@@ -1,18 +1,18 @@
-## Getting Started
+## API Endpoints
 
-### Prerequisites
-- Git
-- Docker
-- Python 3.9+
-- Node.js 14+
+| Endpoint | Method | Description |
+|----------|--------|-------------|
+| `/` | GET | Welcome message |
+| `/hello` | GET | Returns hello message |
+| `/hello/<name>` | GET | Returns personalized hello |
+| `/health` | GET | Health check |
 
-### Installation Steps
-1. Clone the repository
-2. Create and activate virtual environment
-3. Install backend dependencies
-4. Install frontend dependencies
-5. Run the application
+## Development
 
-### Contributors
-- vrak
-- deepseek
+### Backend
+```bash
+cd backend
+python -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+python app.py
